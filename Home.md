@@ -7,7 +7,7 @@ Please read [this official tModLoader guide](https://github.com/tModLoader/tModL
 For easy working with the Druid class, please download [RoACompat.cs](https://github.com/Serork/RoA/blob/main/RoACompat.cs) and place the file into your mod's folder. Don't forget to change the namespace! This file contains everything you will need.
 
 ## Dependencies
-Second, you need to set up the **dependency** with Rise of Ages.
+Then, you need to set up the **dependency** with Rise of Ages.
 
 To do so, add the following line to your ```build.txt```, if you want to make a mod that will not work without Rise of Ages enabled:
 ```
