@@ -4,7 +4,7 @@
 Please read [this official tModLoader guide](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content) if you are not familiar with cross-mod intergrations.
 
 ## Compatibility
-For easy working with the Druid class, please download [RoACompat.cs](https://github.com/Serork/RoA/blob/main/RoACompat.cs) and place the file into your mod's folder. Don't forget to change the namespace to your mod's internal name! This file contains everything you will need.
+For easy working with the Druid class, please download [RoACompat.cs](https://github.com/Serork/RoA/blob/main/RoACompat.cs) and place the file into your mod's folder. Don't forget to change the namespace! This file contains everything you will need.
 
 ## Dependencies
 Second, you need to set up the **dependency** with Rise of Ages.
