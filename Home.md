@@ -1,11 +1,12 @@
 ![riseofagesicon](https://github.com/Serork/RoA/blob/main/icon.png)
 # Cross-mod Intergration with the Druid class
-
 ## First steps
-### Compatibility
+Please read [this official tModLoader guide](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content) if you are not familiar with cross-mod intergrations.
+
+## Compatibility
 For easy working with the Druid class, please download [RoACompat.cs](https://github.com/Serork/RoA/blob/main/RoACompat.cs) and place the file into your mod's folder. Then change the namespace from ```RoA``` to your mod's internal name. This file contains everything you will need.
 
-### Dependencies
+## Dependencies
 Second, you need to set up the **dependency** with Rise of Ages.
 
 To do so, add the following line to your ```build.txt```, if you want to make a mod that will not work without Rise of Ages enabled:
@@ -20,3 +21,19 @@ If you use the second one, override ```IsLoadingEnabled``` hook for added conten
 
 ## Example
 Here is an [example](https://github.com/has2r/Consolaria-2.0/tree/%2336/Content/Crossmod/RoA) of a cross-mod druid content ([Eggplant weapon](https://github.com/has2r/Consolaria-2.0/tree/%2336/Content/Crossmod/RoA/DruidWeapons)) added by [Consolaria](https://github.com/has2r/Consolaria-2.0). Consider checking this out too!
+
+## Methods to work with
+Here is all currently available [Mod.Call](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content#call-aka-modcall-intermediate) functions (no documentation yet).
+
+```csharp
+void MakeItemNature(Item item)
+void MakeItemDruidicWeapon(Item item)
+void SetDruidicWeaponPotentialDamage(Item item, ushort potentialDamage)
+void SetDruidicWeaponFillingRate(Item item, float fillingRate)
+void SetDruidicWeaponValues(Item item, ushort potentialDamage, float fillingRate)
+ushort GetDruidicWeaponBasePotentialDamage(Item item, Player player)
+void MakeProjectileDruidicDamageable(Projectile projectile)
+void SetDruidicProjectileValues(Projectile projectile, bool shouldChargeWreathOnDamage = true, bool shouldApplyAttachedNatureWeaponCurrentDamage = true, float wreathFillingFine = 0f)
+void SetAttachedNatureWeaponToDruidicProjectile(Projectile projectile, Item item)
+Item GetAttachedNatureWeaponToDruidicProjectile(Projectile projectile)
+```
