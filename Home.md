@@ -20,7 +20,7 @@ sortAfter = RoA
 For the second one, you also need to override ```IsLoadingEnabled``` hook for added content (items, for example), and return ```true/false``` depending on if ```RoACompat.IsRoAEnabled``` is ```null```.
 
 ## Example
-Here is an [example](https://github.com/has2r/Consolaria-2.0/tree/%2336/Content/Crossmod/RoA) of the cross-mod druid content ([Eggplant weapon](https://github.com/has2r/Consolaria-2.0/tree/%2336/Content/Crossmod/RoA/DruidWeapons)) added by [Consolaria](https://github.com/has2r/Consolaria-2.0). Consider checking this out too!
+There is an [example](https://github.com/has2r/Consolaria-2.0/tree/%2336/Content/Crossmod/RoA) of the cross-mod druid content ([Eggplant weapon](https://github.com/has2r/Consolaria-2.0/tree/%2336/Content/Crossmod/RoA/DruidWeapons)) added by [Consolaria](https://github.com/has2r/Consolaria-2.0). Consider checking this out too!
 
 ## Methods to work with
 Here are all currently available [Mod.Call](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content#call-aka-modcall-intermediate) (names are the same as the methods' ones) functions (no documentation yet). They can be found in [RoACompat.cs](https://github.com/Serork/RoA/blob/main/RoACompat.cs) file.
