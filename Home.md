@@ -37,3 +37,6 @@ void SetDruidicProjectileValues(Projectile projectile, bool shouldChargeWreathOn
 void SetAttachedNatureWeaponToDruidicProjectile(Projectile projectile, Item item)
 Item GetAttachedNatureWeaponToDruidicProjectile(Projectile projectile)
 ```
+
+## Credits
+[ClickerClassExampleMod](https://github.com/SamsonAllen13/ClickerClassExampleMod) and its wiki.
