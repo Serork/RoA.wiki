@@ -39,4 +39,4 @@ Item GetAttachedNatureWeaponToDruidicProjectile(Projectile projectile)
 ```
 
 ## Credits
-[ClickerClassExampleMod](https://github.com/SamsonAllen13/ClickerClassExampleMod) and its wiki.
+[ClickerClassExampleMod](https://github.com/SamsonAllen13/ClickerClassExampleMod) and its [wiki](https://github.com/SamsonAllen13/ClickerClassExampleMod/wiki).
