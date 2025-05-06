@@ -28,9 +28,7 @@ Here is all currently available [Mod.Call](https://github.com/tModLoader/tModLoa
 ```csharp
 void MakeItemNature(Item item)
 void MakeItemDruidicWeapon(Item item)
-void SetDruidicWeaponPotentialDamage(Item item, ushort potentialDamage)
-void SetDruidicWeaponFillingRate(Item item, float fillingRate)
-void SetDruidicWeaponValues(Item item, ushort potentialDamage, float fillingRate)
+void SetDruidicWeaponValues(Item item, ushort potentialDamage, float fillingRateModifier = 1f)
 ushort GetDruidicWeaponBasePotentialDamage(Item item, Player player)
 void MakeProjectileDruidicDamageable(Projectile projectile)
 void SetDruidicProjectileValues(Projectile projectile, bool shouldChargeWreathOnDamage = true, bool shouldApplyAttachedNatureWeaponCurrentDamage = true, float wreathFillingFine = 0f)
