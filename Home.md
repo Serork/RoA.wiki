@@ -17,7 +17,7 @@ or, if you want to make a mod that will work by itself, but will have additional
 ```
 sortAfter = ClickerClass
 ```
-If you use the second one, override ```IsLoadingEnabled``` hook for added content, and return true/false depending on if ```RoACompat.IsRoAEnabled``` is null.
+For the second one you also need to override ```IsLoadingEnabled``` hook for added content (items, for example), and return ```true/false``` depending on if ```RoACompat.IsRoAEnabled``` is null.
 
 ## Example
 Here is an [example](https://github.com/has2r/Consolaria-2.0/tree/%2336/Content/Crossmod/RoA) of a cross-mod druid content ([Eggplant weapon](https://github.com/has2r/Consolaria-2.0/tree/%2336/Content/Crossmod/RoA/DruidWeapons)) added by [Consolaria](https://github.com/has2r/Consolaria-2.0). Consider checking this out too!
