@@ -15,7 +15,7 @@ modReference = RoA
 ```
 or, if you want to make a mod that will work by itself, but will have additional content when players use Rise of Ages with it:
 ```
-sortAfter = ClickerClass
+sortAfter = RoA
 ```
 For the second one, you also need to override ```IsLoadingEnabled``` hook for added content (items, for example), and return ```true/false``` depending on if ```RoACompat.IsRoAEnabled``` is ```null```.
 
