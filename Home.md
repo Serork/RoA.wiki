@@ -1,5 +1,5 @@
 ![riseofagesicon](https://github.com/Serork/RoA/blob/main/icon.png)
-# Cross-mod Intergration with the Druid class [Work-In-Progress]
+# Druid class Cross-mod Intergration [WIP]
 ## First of all
 Please read [this official tModLoader guide](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content) if you are not familiar with cross-mod concepts. 
 
