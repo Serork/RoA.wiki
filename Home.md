@@ -4,7 +4,7 @@
 Please read [this official tModLoader guide](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content) if you are not familiar with cross-mod concepts. 
 
 ## Compatibility
-For easy working with the Druid class, please download [RoACompat.cs](https://github.com/Serork/RoA/blob/main/RoACompat.cs) and place the file into your mod's folder. Don't forget to change the namespace! This file contains everything you will need.
+To work with the Druid class easily, please download [RoACompat.cs](https://github.com/Serork/RoA/blob/main/RoACompat.cs) and place the file into your mod's folder. Don't forget to change the namespace! This file contains everything you will need.
 
 ## Dependencies
 Then, you have to set up the **dependency** with Rise of Ages.
@@ -17,13 +17,13 @@ or, if you want to make a mod that will work by itself, but will have additional
 ```
 sortAfter = RoA
 ```
-For the second one, you also need to override ```IsLoadingEnabled``` hook for added content (items, for example), and return ```true/false``` depending on if ```RoACompat.IsRoAEnabled``` is ```null```.
+For the second option, you will also need to override the ```IsLoadingEnabled``` hook for added content (items, for example), and return ```true/false``` depending on if ```RoACompat.IsRoAEnabled``` is ```null```.
 
 ## Example
-There is an [example](https://github.com/has2r/Consolaria-2.0/tree/%2336/Content/Crossmod/RoA) of the cross-mod druid content ([Eggplant weapon](https://github.com/has2r/Consolaria-2.0/tree/%2336/Content/Crossmod/RoA/DruidWeapons)) added by [Consolaria](https://github.com/has2r/Consolaria-2.0). Consider checking this out too!
+There is an [example](https://github.com/has2r/Consolaria-2.0/tree/%2336/Content/Crossmod/RoA) of cross-mod Druid content ([Eggplant weapon](https://github.com/has2r/Consolaria-2.0/tree/%2336/Content/Crossmod/RoA/DruidWeapons)) added by [Consolaria](https://github.com/has2r/Consolaria-2.0). Consider checking this out too!
 
 ## Methods to work with
-Here are all currently available [Mod.Call](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content#call-aka-modcall-intermediate) (names are the same as the methods' ones) functions (no documentation yet). They can be found in [RoACompat.cs](https://github.com/Serork/RoA/blob/main/RoACompat.cs) file.
+Here are all currently available [Mod.Call](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content#call-aka-modcall-intermediate) (names are the same as the methods') functions (no documentation yet). They can be found in [RoACompat.cs](https://github.com/Serork/RoA/blob/main/RoACompat.cs) file.
 
 ```csharp
 void MakeItemNature(Item item)
